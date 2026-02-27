@@ -1,4 +1,5 @@
 import { Component, HostListener } from '@angular/core';
+import { DarkModeService } from '../../services/dark-mode.service';
 
 @Component({
   selector: 'app-header',
@@ -8,6 +9,17 @@ import { Component, HostListener } from '@angular/core';
 export class HeaderComponent {
   isMenuOpen = false;
   isScrolled = false;
+  isDarkMode = false;
+
+  constructor(public darkModeService: DarkModeService) {
+    this.darkModeService.darkMode$.subscribe(isDark => {
+      this.isDarkMode = isDark;
+    });
+  }
+
+  toggleDarkMode() {
+    this.darkModeService.toggleDarkMode();
+  }
 
   toggleMenu() {
     this.isMenuOpen = !this.isMenuOpen;

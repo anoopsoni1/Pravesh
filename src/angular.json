@@ -25,16 +25,8 @@
           "configurations": {
             "production": {
               "budgets": [
-                {
-                  "type": "initial",
-                  "maximumWarning": "500kb",
-                  "maximumError": "1mb"
-                },
-                {
-                  "type": "anyComponentStyle",
-                  "maximumWarning": "2kb",
-                  "maximumError": "4kb"
-                }
+                {"type": "initial", "maximumWarning": "500kb", "maximumError": "1mb"},
+                {"type": "anyComponentStyle", "maximumWarning": "2kb", "maximumError": "4kb"}
               ],
               "outputHashing": "all"
             },
@@ -52,19 +44,13 @@
         "serve": {
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
-            "production": {
-              "buildTarget": "devbootcamp:build:production"
-            },
-            "development": {
-              "buildTarget": "devbootcamp:build:development"
-            }
+            "production": {"buildTarget": "devbootcamp:build:production"},
+            "development": {"buildTarget": "devbootcamp:build:development"}
           },
           "defaultConfiguration": "development"
         }
       }
     }
   },
-  "cli": {
-    "analytics": false
-  }
+  "cli": {"analytics": false}
 }

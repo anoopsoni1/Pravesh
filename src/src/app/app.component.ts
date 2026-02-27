@@ -10,7 +10,7 @@ import { ErrorHandlerService, ErrorMessage } from './services/error-handler.serv
   styleUrls: ['./app.component.css']
 })
 export class AppComponent {
-  title = 'DevBootcamp';
+  title = 'EuroTechnologies';
   isLoading = false;
   isDarkMode = false;
   errorMessage: ErrorMessage | null = null;

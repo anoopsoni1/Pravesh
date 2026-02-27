@@ -1,0 +1,22 @@
+<section class="reviews-page">
+  <div class="container">
+    <h1 class="reviews-page-title">All Reviews</h1>
+    <div class="reviews-grid">
+      <article class="review-card" *ngFor="let testimonial of testimonials">
+        <div class="review-stars">
+          <i class="fas fa-star" *ngFor="let star of [1,2,3,4,5]"></i>
+        </div>
+        <p class="review-quote">"{{ testimonial.feedback }}"</p>
+        <div class="review-author">
+          <div class="review-avatar">
+            <i class="fas fa-user"></i>
+          </div>
+          <div class="review-author-info">
+            <h4>{{ testimonial.name }}</h4>
+            <span>{{ testimonial.role }}</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
